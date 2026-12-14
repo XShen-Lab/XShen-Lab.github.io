@@ -23,7 +23,7 @@ layout: default
   {% endfor %}
 {% endif %}
 
-<article class="blog-post">
+<article class="blog-post{% if page.photo_post %} blog-post--photo{% endif %}">
   <header class="blog-post-header">
     <a class="blog-back" href="{{ blog_url | relative_url }}"><span aria-hidden="true">←</span> {{ blog_label }}</a>
     <div class="blog-post-kicker">
@@ -47,20 +47,24 @@ layout: default
   {% if page.image %}
     <figure class="blog-post-figure{% if page.image_fit == 'contain' %} is-contain{% endif %}"{% if page.image_position %} style="--blog-image-position: {{ page.image_position }}"{% endif %}>
       <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | xml_escape }}">
-      {% if page.image_caption or page.image_credit %}<figcaption>{% if page.image_caption %}{{ page.image_caption }}{% endif %}{% if page.image_credit %}<span>{{ page.image_credit }}</span>{% endif %}</figcaption>{% endif %}
+      {% if page.photo_post %}
+        <figcaption>{{ content }}</figcaption>
+      {% elsif page.image_caption or page.image_credit %}<figcaption>{% if page.image_caption %}{{ page.image_caption }}{% endif %}{% if page.image_credit %}<span>{{ page.image_credit }}</span>{% endif %}</figcaption>{% endif %}
     </figure>
   {% endif %}
 
-  <div class="blog-post-body">
-    {{ content }}
-  </div>
+  {% unless page.photo_post %}
+    <div class="blog-post-body">
+      {{ content }}
+    </div>
 
-  <footer class="blog-post-footer">
-    {% if page.tags %}
-      <ul class="blog-post-tags" aria-label="{% if chinese_post %}文章主题{% else %}Post topics{% endif %}">
-        {% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}
-      </ul>
-    {% endif %}
-    <a class="rna-text-link" href="{{ blog_url | relative_url }}">{{ blog_label }} <span aria-hidden="true">↗</span></a>
-  </footer>
+    <footer class="blog-post-footer">
+      {% if page.tags %}
+        <ul class="blog-post-tags" aria-label="{% if chinese_post %}文章主题{% else %}Post topics{% endif %}">
+          {% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}
+        </ul>
+      {% endif %}
+      <a class="rna-text-link" href="{{ blog_url | relative_url }}">{{ blog_label }} <span aria-hidden="true">↗</span></a>
+    </footer>
+  {% endunless %}
 </article>

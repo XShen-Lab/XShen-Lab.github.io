@@ -542,3 +542,46 @@ html[lang="zh-CN"] .page-post .blog-post-body p {
   .blog-card-image img { transform: none !important; }
   .blog-card-image > span { display: none; }
 }
+
+/* A single photograph and its caption share a compact column. */
+.page-post main > section:first-of-type:has(.blog-post--photo) {
+  padding-block: 0 clamp(24px, 4vw, 48px);
+}
+.blog-post--photo {
+  width: min(100%, 840px);
+  margin-inline: auto;
+}
+.blog-post--photo .blog-post-header {
+  min-height: 0;
+  padding: clamp(24px, 4vw, 48px) 0 22px;
+  background: transparent;
+}
+.blog-post--photo .blog-back { margin-bottom: 20px; color: var(--text-soft); }
+.page-post .blog-post--photo .blog-post-kicker a { color: var(--primary); }
+.page-post .blog-post.blog-post--photo .blog-post-header h1.blog-post-title-wide {
+  max-width: none;
+  margin: 12px 0;
+  font-size: clamp(1.7rem, 4vw, 3.1rem);
+  line-height: 1.2;
+  color: var(--text);
+}
+.blog-post--photo .blog-post-byline { margin: 0; color: var(--text-soft); }
+.blog-post--photo .blog-post-figure { width: 100%; margin: 0; }
+.blog-post--photo .blog-post-figure img {
+  height: auto;
+  max-height: none;
+  box-shadow: none;
+}
+.blog-post--photo .blog-post-figure figcaption {
+  display: block;
+  padding: 20px 0 32px;
+  border: 0;
+}
+.blog-post--photo .blog-post-figure figcaption p {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+}

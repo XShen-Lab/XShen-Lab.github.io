@@ -1,5 +1,6 @@
 {% assign events = site.data.album | sort: "month" | reverse %}
 {% assign years = events | group_by_exp: "event", "event.month | slice: 0, 4" %}
+{% assign posts = site.posts | where: "lang", page.lang %}
 {% assign zh = false %}
 {% if page.lang == "zh-CN" %}{% assign zh = true %}{% endif %}
 
@@ -38,6 +39,12 @@
             <a class="album-extra" href="{{ path | relative_url }}" aria-label="{{ photo_alt | escape }}">{% if zh %}第 {{ forloop.index }} 张{% else %}Photo {{ forloop.index }}{% endif %}</a>
           {% endif %}
         {% endfor %}
+        {% if event.story_id %}
+          {% assign story = posts | where: "story_id", event.story_id | first %}
+          {% if story %}
+            <a class="album-story" href="{{ story.url | relative_url }}" aria-label="{% if zh %}阅读博客《{{ story.title | escape }}》{% else %}Read blog post about {{ story.title | escape }}{% endif %}">{% if zh %}阅读博客{% else %}Read blog post{% endif %} <span aria-hidden="true">→</span></a>
+          {% endif %}
+        {% endif %}
       </article>
     {% endfor %}
   </div>
@@ -51,4 +58,4 @@
     </div>
   </dialog>
 </div>
-<script src="{{ '/_scripts/album.js' | relative_url }}?v=2" defer></script>
+<script src="{{ '/_scripts/album.js' | relative_url }}?v=3" defer></script>

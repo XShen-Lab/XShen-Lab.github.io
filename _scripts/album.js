@@ -55,7 +55,10 @@
     cover.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      photos = card.querySelectorAll("a");
+      photos = card.querySelectorAll(".album-photo, .album-extra");
+      const story = card.querySelector(".album-story");
+      controls.querySelector(".album-story")?.remove();
+      if (story) controls.querySelector("#album-caption").append(story.cloneNode(true));
       controls.querySelector("span").textContent = cover.querySelector("span").textContent;
       arrows.forEach(arrow => { arrow.disabled = photos.length === 1; });
       show(0);

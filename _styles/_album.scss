@@ -143,3 +143,19 @@ html:has(.album-viewer[open]) { overflow: hidden; }
   .album-photo time { margin-top: 10px; }
   .album-photo span { font-size: 1.14rem; }
 }
+
+.album-story {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 0;
+  color: var(--primary);
+  font: 600 .9rem/1.5 var(--sans);
+  text-underline-offset: 4px;
+}
+.album-controls .album-story {
+  display: flex;
+  width: fit-content;
+  margin-inline: auto;
+  color: #f4c3ad;
+}

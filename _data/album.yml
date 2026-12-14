@@ -2,6 +2,7 @@
 - month: "2026-11"
   en: Involution King Cup · Eight Runners, 50 Kilometers
   zh-CN: 内卷王杯 · 八个人的 50 公里
+  story_id: neijuan-cup-2026
   image_dir: /images/blog/neijuan-cup-2026/
   photos:
     - image: lab-team
@@ -42,6 +43,7 @@
         zh-CN: 2026 年内卷王杯各参赛队在奥林匹克森林公园的赛后大合影。
 
 - month: "2026-11"
+  story_id: shuqin-defense
   en: After Shuqin’s PhD defense
   zh-CN: 姝琴博士论文答辩后合影
   photos:
