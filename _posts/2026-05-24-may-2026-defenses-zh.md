@@ -4,7 +4,8 @@ excerpt: 恭喜2019级博士生陶宜冰、2020级博士生黄梦元、2021级�
 author: XShen Lab
 story_id: may-2026-defenses
 category_id: lab-news
-display_date: 2026 年 5 月
+date: 2026-05-24
+display_date: 2026 年 5 月 24 日
 lang: zh-CN
 permalink: /zh/blog/may-2026-defenses/
 translation_url: /blog/may-2026-defenses/

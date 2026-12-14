@@ -17,7 +17,8 @@
 
   <div class="album-grid">
     {% for event in events %}
-      {% assign date = event.month | append: '-01' %}
+      {% assign day = event.day | default: '01' %}
+      {% assign date = event.month | append: '-' | append: day %}
       {% assign cover = event.photos.first %}
       {% assign image_dir = event.image_dir | default: '/images/album/' %}
       {% assign loading = 'lazy' %}
@@ -32,7 +33,11 @@
               {% if event.photos.size > 1 %}
                 <small class="album-count">{{ event.photos.size }} {% if zh %}张{% else %}photos{% endif %}</small>
               {% endif %}
-              <time datetime="{{ event.month }}">{% if zh %}{{ date | date: "%Y年%-m月" }}{% else %}{{ date | date: "%B %Y" }}{% endif %}</time>
+              {% if event.day %}
+                <time datetime="{{ date }}">{% if zh %}{{ date | date: "%Y年%-m月%-d日" }}{% else %}{{ date | date: "%B %-d, %Y" }}{% endif %}</time>
+              {% else %}
+                <time datetime="{{ event.month }}">{% if zh %}{{ date | date: "%Y年%-m月" }}{% else %}{{ date | date: "%B %Y" }}{% endif %}</time>
+              {% endif %}
               <span>{{ event[page.lang] | escape }}</span>
             </a>
           {% else %}
