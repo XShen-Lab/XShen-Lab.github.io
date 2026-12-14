@@ -1,19 +1,17 @@
 (() => {
   const album = document.querySelector(".album");
   const filters = album.querySelector(".publication-year-rail");
-  const photos = [...album.querySelectorAll(".album-photo")];
+  const events = [...album.querySelectorAll(".album-event")];
   const language = document.querySelector(".language-switch");
   const url = new URL(location.href);
-  let visible;
 
   function filter(year) {
-    if (!photos.some(photo => photo.dataset.year === year)) year = "";
+    if (!events.some(card => card.dataset.year === year)) year = "";
     filters.querySelectorAll("button").forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.year === year));
     });
-    visible = photos.filter(photo => {
-      photo.hidden = !!year && photo.dataset.year !== year;
-      return !photo.hidden;
+    events.forEach(card => {
+      card.hidden = !!year && card.dataset.year !== year;
     });
     if (year) url.searchParams.set("year", year);
     else url.searchParams.delete("year");
@@ -36,26 +34,35 @@
   const close = dialog.querySelector("[data-close]");
   const arrows = controls.querySelectorAll("button");
   dialog.insertBefore(image, controls);
+  let photos;
   let current;
 
   function show(index) {
-    current = (index + visible.length) % visible.length;
-    const photo = visible[current];
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current];
+    image.alt = photo.querySelector("img")?.alt || photo.getAttribute("aria-label");
     image.src = photo.href;
-    image.alt = photo.querySelector("img").alt;
-    controls.querySelector("small").textContent =
-      photo.querySelector("time").textContent + "   ·   " + (current + 1) + " / " + visible.length;
-    controls.querySelector("span").textContent = photo.querySelector("span").textContent;
-    arrows.forEach(arrow => { arrow.disabled = visible.length === 1; });
+    const date = photos[0].querySelector("time").textContent;
+    controls.querySelector("small").textContent = photos.length === 1
+      ? date
+      : date + " · " + (current + 1) + " / " + photos.length;
   }
 
-  photos.forEach(photo => photo.addEventListener("click", event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    show(visible.indexOf(photo));
-    dialog.showModal();
-    close.focus();
-  }));
+  events.forEach(card => {
+    const cover = card.querySelector(".album-photo");
+    card.querySelectorAll(".album-extra").forEach(link => { link.hidden = true; });
+    cover.setAttribute("aria-haspopup", "dialog");
+    cover.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      photos = card.querySelectorAll("a");
+      controls.querySelector("span").textContent = cover.querySelector("span").textContent;
+      arrows.forEach(arrow => { arrow.disabled = photos.length === 1; });
+      show(0);
+      dialog.showModal();
+      close.focus();
+    });
+  });
 
   close.addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", event => {
@@ -65,5 +72,17 @@
   dialog.addEventListener("keydown", event => {
     if (event.key === "ArrowLeft") show(current - 1);
     if (event.key === "ArrowRight") show(current + 1);
+  });
+
+  let start;
+  dialog.addEventListener("touchstart", event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  dialog.addEventListener("touchend", event => {
+    if (!start || photos.length < 2 || window.visualViewport?.scale > 1) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    if (Math.abs(dx) > Math.max(45, Math.abs(dy) * 1.5)) show(current + (dx < 0 ? 1 : -1));
   });
 })();
