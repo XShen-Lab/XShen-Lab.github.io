@@ -18,11 +18,12 @@
     {% for event in events %}
       {% assign date = event.month | append: '-01' %}
       {% assign cover = event.photos.first %}
+      {% assign image_dir = event.image_dir | default: '/images/album/' %}
       {% assign loading = 'lazy' %}
       {% if forloop.first %}{% assign loading = 'eager' %}{% endif %}
       <article class="album-event" data-year="{{ event.month | slice: 0, 4 }}" style="--ratio: {{ cover.width | times: 1.0 | divided_by: cover.height | round: 5 }}">
         {% for photo in event.photos %}
-          {% assign path = '/images/album/' | append: photo.image | append: '.jpg' %}
+          {% assign path = image_dir | append: photo.image | append: '.jpg' %}
           {% assign photo_alt = photo.alt[page.lang] %}
           {% if forloop.first %}
             <a class="album-photo" href="{{ path | relative_url }}">

@@ -1,5 +1,47 @@
 # One entry per event. The first photo is the cover.
 - month: "2026-11"
+  en: Involution King Cup · Eight Runners, 50 Kilometers
+  zh-CN: 内卷王杯 · 八个人的 50 公里
+  image_dir: /images/blog/neijuan-cup-2026/
+  photos:
+    - image: lab-team
+      width: 2160
+      height: 1578
+      alt:
+        en: XShen Lab runners and supporters pose by the lake at Olympic Forest Park.
+        zh-CN: 实验室队员和加油团在奥林匹克森林公园的湖边合影。
+    - image: shen-10k
+      width: 1100
+      height: 1467
+      alt:
+        en: Prof. Shen runs the 10 km race wearing bib C-1.
+        zh-CN: 沈晓骅老师佩戴 C-1 号牌跑在 10 公里赛道上。
+    - image: shen-lakeside
+      width: 1100
+      height: 1467
+      alt:
+        en: Prof. Shen smiles as she runs past the camera by the lake.
+        zh-CN: 沈晓骅老师沿湖奔跑，向镜头微笑。
+    - image: shen-award
+      width: 1320
+      height: 990
+      alt:
+        en: Prof. Shen wears her medal for third place in the women’s 10 km.
+        zh-CN: 沈晓骅老师佩戴女子 10 公里季军奖牌合影。
+    - image: xinyun-award
+      width: 1320
+      height: 880
+      alt:
+        en: Xinyun holds her certificate for second place in the women’s 5 km.
+        zh-CN: 胡昕昀手持女子 5 公里亚军证书合影。
+    - image: cup-group
+      width: 993
+      height: 379
+      alt:
+        en: Teams gather at Olympic Forest Park after the 2026 Involution King Cup.
+        zh-CN: 2026 年内卷王杯各参赛队在奥林匹克森林公园的赛后大合影。
+
+- month: "2026-11"
   en: After Shuqin’s PhD defense
   zh-CN: 姝琴博士论文答辩后合影
   photos:

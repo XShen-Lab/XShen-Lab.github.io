@@ -35,7 +35,7 @@
 
 /* Share each row in proportion to the originals, including portrait photos. */
 .album-event {
-  flex: var(--ratio) 1 calc(17% * var(--ratio));
+  flex: var(--ratio) 1 calc(16.5% * var(--ratio));
   min-width: 0;
   max-width: 820px;
 }
