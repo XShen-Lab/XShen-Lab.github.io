@@ -54,6 +54,18 @@
         en: The group poses with bouquets under the doctoral defense banner.
         zh-CN: 大家手捧鲜花，在清华大学博士学位论文答辩会横幅下合影。
 
+- month: "2026-05"
+  story_id: may-2026-defenses
+  en: Lab photo after the PhD defenses of Yibing, Mengyuan and Shaoqian
+  zh-CN: yibing、mengyuan、shaoqian毕业答辩后实验室合影
+  photos:
+    - image: 2026-05-phd-defenses
+      width: 2400
+      height: 1800
+      alt:
+        en: Lab members pose with bouquets beneath the doctoral defense banner at Tsinghua University.
+        zh-CN: 实验室成员在清华大学博士学位论文答辩会横幅下合影，几位同学手捧鲜花。
+
 - month: "2025-12"
   en: Lab photo after Christmas dinner
   zh-CN: 圣诞晚宴后实验室合影
