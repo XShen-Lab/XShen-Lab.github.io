@@ -8,8 +8,8 @@ display_date: November 2025
 lang: en
 permalink: /blog/siyang-defense/
 translation_url: /zh/blog/siyang-defense/
-image: /images/album/2025-11-siyang-defense.jpg
-image_alt: Lab members gather on the steps of the Mong Man Wai Institute of Medical Systems Biology after Siyang Li’s PhD defense.
+image: /images/album/2025-11-siyang-defense-banner.jpg
+image_alt: Group photo beneath the Tsinghua University doctoral defense banner after Siyang Li’s PhD defense.
 photo_post: true
 title_layout: wide
 ---

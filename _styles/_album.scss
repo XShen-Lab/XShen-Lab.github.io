@@ -60,6 +60,15 @@
   font: 500 .8rem/1.5 var(--sans);
 }
 
+.album-count--below {
+  position: static;
+  float: right;
+  margin-top: 16px;
+  padding: 0;
+  background: transparent;
+  color: var(--text-soft);
+}
+
 .album-photo picture,
 .album-photo img {
   display: block;
@@ -141,6 +150,7 @@ html:has(.album-viewer[open]) { overflow: hidden; }
   .album .publication-year-rail button { justify-content: center; flex: 1; padding: 8px 3px; font-size: .9rem; }
   .album .publication-year-rail small { display: none; }
   .album-event { flex-basis: 100%; }
+  .album-count--below,
   .album-photo time { margin-top: 10px; }
   .album-photo span { font-size: 1.14rem; }
 }

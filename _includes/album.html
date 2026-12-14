@@ -31,7 +31,7 @@
             <a class="album-photo" href="{{ path | relative_url }}">
               {% include responsive-image.html image=path alt=photo_alt loading=loading sizes="(max-width: 700px) 100vw, (max-width: 1150px) 50vw, 560px" %}
               {% if event.photos.size > 1 %}
-                <small class="album-count">{{ event.photos.size }} {% if zh %}张{% else %}photos{% endif %}</small>
+                <small class="album-count{% if event.count_below %} album-count--below{% endif %}">{{ event.photos.size }} {% if zh %}张{% else %}photos{% endif %}</small>
               {% endif %}
               {% if event.day %}
                 <time datetime="{{ date }}">{% if zh %}{{ date | date: "%Y年%-m月%-d日" }}{% else %}{{ date | date: "%B %-d, %Y" }}{% endif %}</time>

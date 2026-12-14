@@ -80,9 +80,16 @@
 
 - month: "2025-11"
   story_id: siyang-defense
+  count_below: true
   en: Lab photo after Siyang’s PhD defense
   zh-CN: 思扬博士论文答辩后实验室合影
   photos:
+    - image: 2025-11-siyang-defense-banner
+      width: 2400
+      height: 1800
+      alt:
+        en: Group photo beneath the Tsinghua University doctoral defense banner after Siyang Li’s PhD defense.
+        zh-CN: 李思扬博士论文答辩后，大家在清华大学博士学位论文答辩会横幅下合影。
     - image: 2025-11-siyang-defense
       width: 1440
       height: 960

@@ -8,8 +8,8 @@ display_date: 2025 年 11 月
 lang: zh-CN
 permalink: /zh/blog/siyang-defense/
 translation_url: /blog/siyang-defense/
-image: /images/album/2025-11-siyang-defense.jpg
-image_alt: 李思扬博士论文答辩后，实验室成员在蒙民伟医学系统生物学研究所的台阶上合影。
+image: /images/album/2025-11-siyang-defense-banner.jpg
+image_alt: 李思扬博士论文答辩后，大家在清华大学博士学位论文答辩会横幅下合影。
 photo_post: true
 title_layout: wide
 ---
