@@ -14,6 +14,9 @@ zh:
   - title: 展廊
     url: /zh/gallery/
     tooltip: 探索实验室科学展廊
+  - title: 相册
+    url: /zh/album/
+    tooltip: 按年份浏览实验室相册
   - title: 资源
     url: /zh/resources/
     tooltip: 分析流程、实验方案与实验室资源

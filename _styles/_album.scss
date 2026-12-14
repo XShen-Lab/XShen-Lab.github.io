@@ -1,0 +1,129 @@
+.page-inner main > section:first-of-type:has(.album) {
+  padding-top: clamp(36px, 5vw, 76px);
+}
+
+.album [hidden] { display: none; }
+
+.album-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 30px;
+}
+
+.page-inner main .album h1 {
+  margin: 0;
+  font-size: clamp(2.7rem, 5vw, 4.8rem);
+  line-height: 1.12;
+}
+
+.album .publication-year-rail {
+  max-width: 100%;
+  padding: 0;
+}
+
+.album-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: clamp(28px, 3vw, 48px) 2%;
+}
+
+/* Share each row in proportion to the originals, including portrait photos. */
+.album-photo {
+  flex: var(--ratio) 1 calc(17% * var(--ratio));
+  min-width: 0;
+  max-width: 820px;
+  color: var(--text);
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+.album-photo picture,
+.album-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--ratio);
+  height: auto;
+}
+
+.album-photo picture { background: var(--background-alt); }
+.album-photo time {
+  display: block;
+  margin: 16px 0 5px;
+  font: 500 .83rem/1.4 var(--code);
+  color: var(--primary);
+}
+.album-photo span {
+  font: 500 clamp(1rem, 1.45vw, 1.4rem)/1.4 var(--heading);
+}
+html[lang="zh-CN"] .album-photo span { font-family: "Songti SC", "STSong", serif; }
+.album-photo:is(:hover, :focus-visible) span { color: var(--primary); }
+
+html:has(.album-viewer[open]) { overflow: hidden; }
+.album-viewer {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 12px 2vw 22px;
+  background: rgb(14 17 15 / 96%);
+  color: #fff;
+}
+
+.album-viewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  gap: 14px;
+}
+
+.album-viewer img {
+  width: auto;
+  height: auto;
+  align-self: center;
+  object-fit: contain;
+}
+
+.album-viewer button {
+  border: 1px solid #ffffff65;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  color: inherit;
+  font-size: 1.45rem;
+}
+.album-viewer button:is(:hover, :focus-visible) { background: #ffffff25; }
+.album-viewer button:disabled { visibility: hidden; }
+.album-viewer [data-close] { justify-self: end; }
+.album-controls {
+  display: grid;
+  width: min(100%, 700px);
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+  text-align: center;
+}
+.album-controls small {
+  display: block;
+  color: #d9cec2;
+  font: .82rem/1.65 var(--code);
+}
+
+@media (max-width: 700px) {
+  .album-head { gap: 16px; padding-bottom: 14px; margin-bottom: 20px; }
+  .album .publication-year-rail { width: 100%; gap: 0; justify-content: space-between; }
+  .album .publication-year-rail button { justify-content: center; flex: 1; padding: 8px 3px; font-size: .9rem; }
+  .album .publication-year-rail small { display: none; }
+  .album-photo { flex-basis: 100%; }
+  .album-photo time { margin-top: 10px; }
+  .album-photo span { font-size: 1.14rem; }
+}

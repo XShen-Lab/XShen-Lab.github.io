@@ -1,0 +1,81 @@
+# Keep newest first. Filename prefixes are event months (YYYY-MM), not file export dates.
+- image: 2026-11-shuqin-defense
+  width: 2400
+  height: 1800
+  en: After Shuqin’s PhD defense
+  zh-CN: 姝琴博士论文答辩后合影
+  alt:
+    en: The group poses with bouquets under the doctoral defense banner.
+    zh-CN: 大家手捧鲜花，在清华大学博士学位论文答辩会横幅下合影。
+
+- image: 2025-12-christmas
+  width: 1440
+  height: 1080
+  en: Lab photo after Christmas dinner
+  zh-CN: 圣诞晚宴后实验室合影
+  alt:
+    en: Lab members gather around a Christmas tree and a polar bear decoration.
+    zh-CN: 实验室成员在圣诞树和北极熊摆件旁合影。
+
+- image: 2025-11-siyang-defense
+  width: 1440
+  height: 960
+  en: Lab photo after Siyang’s PhD defense
+  zh-CN: 思扬博士论文答辩后实验室合影
+  alt:
+    en: Lab members sit together on the wooden steps of the Mong Man Wai Institute.
+    zh-CN: 实验室成员坐在蒙民伟医学系统生物学研究所的木台阶上合影。
+
+- image: 2024-05-retreat-lawn
+  width: 2400
+  height: 1378
+  en: Lab retreat · On the lawn
+  zh-CN: 实验室团建 · 山脚草坪合影
+  alt:
+    en: Lab members pose on a sunny lawn with green hills behind them.
+    zh-CN: 实验室成员在阳光下的草坪上合影，身后是青山和木屋。
+
+- image: 2024-05-retreat-flowers
+  width: 2400
+  height: 1390
+  en: Lab retreat · In the flower field
+  zh-CN: 实验室团建 · 花田合影
+  alt:
+    en: Lab members make heart shapes with their hands among red and yellow flowers.
+    zh-CN: 大家站在红黄相间的花田里，对着镜头比心。
+
+- image: 2023-12-ski-slope
+  width: 1622
+  height: 1080
+  en: Ski retreat after the first snow
+  zh-CN: 初雪后滑雪团建 · 雪坡合影
+  alt:
+    en: The group poses with skis and snowboards on a snowy slope under a blue sky.
+    zh-CN: 蓝天下，大家带着双板和单板在雪坡上合影。
+
+- image: 2023-12-ski-lift
+  width: 1080
+  height: 1440
+  en: Ski retreat · By the lift
+  zh-CN: 初雪后滑雪团建 · 缆车站合影
+  alt:
+    en: Lab members in ski gear wave beside the lift at the foot of the slope.
+    zh-CN: 大家穿着滑雪服在雪道下方的缆车站前挥手。
+
+- image: 2023-05-cup-group
+  width: 2400
+  height: 1600
+  en: Involution King Cup · Group photo
+  zh-CN: 内卷王杯赛后集体合影
+  alt:
+    en: Participants pose with trophies, medals and certificates in front of the Olympic Tower.
+    zh-CN: 参赛者带着奖杯、奖牌和证书在奥林匹克塔前合影。
+
+- image: 2023-05-cup-lab
+  width: 2400
+  height: 1600
+  en: Involution King Cup · Lab photo
+  zh-CN: 内卷王杯赛后实验室合影
+  alt:
+    en: Lab members wave in front of the Beijing 2022 Olympic Torch Relay sign.
+    zh-CN: 实验室成员在北京冬奥会火炬传递标志前挥手合影。

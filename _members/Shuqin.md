@@ -1,5 +1,5 @@
 ---
-name: Zhou, Shuqin 周淑琴
+name: Zhou, Shuqin 周姝琴
 role: phd
 cohort: 2020
 image: images/members/shuqinzhou.jpg

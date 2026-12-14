@@ -1,5 +1,5 @@
 ---
-title: 周淑琴
+title: 周姝琴
 layout: member
 member_slug: Shuqin
 permalink: /zh/people/shuqin/
