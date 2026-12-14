@@ -68,8 +68,9 @@
         zh-CN: 实验室成员在清华大学博士学位论文答辩会横幅下合影，几位同学手捧鲜花。
 
 - month: "2025-12"
-  en: Lab photo after Christmas dinner
-  zh-CN: 圣诞晚宴后实验室合影
+  en: Lab retreat · Christmas dinner
+  zh-CN: 实验室团建 · 圣诞晚宴
+  count_below: true
   photos:
     - image: 2025-12-christmas
       width: 1440
@@ -77,6 +78,42 @@
       alt:
         en: Lab members gather around a Christmas tree and a polar bear decoration.
         zh-CN: 实验室成员在圣诞树和北极熊摆件旁合影。
+    - image: 2025-12-retreat-sportswear
+      width: 1706
+      height: 1279
+      alt:
+        en: A lab member holds up a green gift box and gives a thumbs-up at dinner.
+        zh-CN: 一位实验室成员在晚宴上举起绿色礼盒，竖起大拇指。
+    - image: 2025-12-retreat-tree-duo
+      width: 1706
+      height: 1279
+      alt:
+        en: Two lab members pose with their gifts in front of the Christmas tree.
+        zh-CN: 两位实验室成员拿着礼物在圣诞树前合影。
+    - image: 2025-12-retreat-raffle
+      width: 1706
+      height: 1279
+      alt:
+        en: A lab member receives a prize beside the hosts and a red raffle box.
+        zh-CN: 晚宴抽奖时，一位实验室成员在主持人和红色抽奖箱旁领奖。
+    - image: 2025-12-retreat-blue-box
+      width: 1706
+      height: 1279
+      alt:
+        en: A lab member holds a blue gift box beside the Christmas tree.
+        zh-CN: 一位实验室成员手捧蓝色礼盒，在圣诞树旁留影。
+    - image: 2025-12-retreat-two-gifts
+      width: 1706
+      height: 1279
+      alt:
+        en: A lab member displays two gifts in front of the Christmas tree.
+        zh-CN: 一位实验室成员在圣诞树前展示两份礼物。
+    - image: 2025-12-retreat-prize-box
+      width: 1706
+      height: 1279
+      alt:
+        en: A smiling lab member holds a boxed prize as the host speaks.
+        zh-CN: 一位实验室成员笑着捧起奖品，主持人正在一旁讲话。
 
 - month: "2025-11"
   story_id: siyang-defense
