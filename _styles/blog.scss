@@ -468,6 +468,18 @@ html[lang="zh-CN"] .page-post .blog-post-body p {
   line-height: 0.72;
 }
 
+.blog-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  align-items: start;
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.blog-photo-pair .figure {
+  margin: 0;
+}
+
 .blog-post-footer {
   display: flex;
   width: min(calc(100% - 2 * var(--gutter)), 960px);
