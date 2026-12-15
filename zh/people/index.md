@@ -56,12 +56,9 @@ member_gallery: true
 
 {% include section.html %}
 
-<div class="people-section people-section--placeholder">
+<div class="people-section">
   <h2 id="科研助理">科研助理</h2>
-  <div class="people-placeholder" aria-label="科研助理">
-    <span>科研助理</span>
-    <strong>信息待更新</strong>
-  </div>
+  {% include people/gallery.html role="research-assistant" id="zh-research-assistant-gallery" label="科研助理" %}
 </div>
 
 {% include section.html %}

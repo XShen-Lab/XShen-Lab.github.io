@@ -18,6 +18,10 @@ undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
 
+research-assistant:
+  icon: fa-solid fa-flask
+  description: Research Assistant
+
 admin:
   icon: fa-solid fa-user-tie
   description: Lab Manager

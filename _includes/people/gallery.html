@@ -9,6 +9,7 @@
 {% assign gallery_count = gallery_members.size %}
 {% assign chinese_gallery = false %}
 {% assign count_label = "members" %}
+{% if gallery_count == 1 %}{% assign count_label = "member" %}{% endif %}
 {% assign previous_label = "Previous members" %}
 {% assign next_label = "Next members" %}
 {% assign auto_start_label = "Auto glide" %}

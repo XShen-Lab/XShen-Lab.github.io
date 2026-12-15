@@ -59,12 +59,9 @@ nav:
 
 {% include section.html %}
 
-<div class="people-section people-section--placeholder">
+<div class="people-section">
   <h2 id="research-assistants">Research Assistants</h2>
-  <div class="people-placeholder" aria-label="Research Assistants">
-    <span>Research Assistant</span>
-    <strong>Information forthcoming</strong>
-  </div>
+  {% include people/gallery.html role="research-assistant" id="research-assistant-gallery" label="Research Assistants" %}
 </div>
 
 {% include section.html %}
