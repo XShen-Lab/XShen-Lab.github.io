@@ -541,9 +541,9 @@
   .gallery-viewer { width: 100vw; height: 100svh; border: 0; }
   .gallery-viewer__stage { padding: 68px 20px 24px; }
   .gallery-viewer figure > img { max-height: 56svh; }
-  .gallery-viewer__nav { top: 44%; }
-  .gallery-viewer__nav--previous { left: 12px; }
-  .gallery-viewer__nav--next { right: 12px; }
+  .gallery-viewer__nav { top: 14px; transform: none; }
+  .gallery-viewer__nav--previous { left: 14px; }
+  .gallery-viewer__nav--next { left: 72px; right: auto; }
   .gallery-viewer__close { right: 14px; top: 14px; }
   .gallery-viewer figcaption > p:not(.gallery-viewer__source, .gallery-viewer__count) { font-size: 0.8rem; }
 }

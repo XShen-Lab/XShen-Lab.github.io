@@ -15,10 +15,10 @@ en:
     next: Next image
     slides:
       - image: /images/home/information-flow/pol-ii-subunits.webp
-        width: 1254
-        height: 1254
+        width: 1520
+        height: 1520
         title: RNA polymerase II
-        alt: Conceptual illustration of twelve RNA polymerase II subunits labeled RPB1 through RPB12.
+        alt: Surface view of yeast RNA polymerase II with its twelve subunits labeled RPB1–RPB12.
       - image: /images/home/information-flow/noncoding-genome-art.webp
         width: 1196
         height: 1082
@@ -132,10 +132,10 @@ zh-CN:
     next: 下一张图片
     slides:
       - image: /images/home/information-flow/pol-ii-subunits.webp
-        width: 1254
-        height: 1254
+        width: 1520
+        height: 1520
         title: RNA 聚合酶 II
-        alt: RPB1 至 RPB12 十二个 RNA 聚合酶 II 亚基的概念示意图。
+        alt: 酿酒酵母 RNA 聚合酶 II 的表面模型，标出了 RPB1 至 RPB12 十二个亚基。
       - image: /images/home/information-flow/noncoding-genome-art.webp
         width: 1196
         height: 1082
